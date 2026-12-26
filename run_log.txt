@@ -1,20 +1,20 @@
 IPA Hub Update Run Log
 =========================
-Timestamp: 2026-12-26T12:55:35+00:00
+Timestamp: 2026-12-26T21:45:21+00:00
 
 Performance Timing:
-  Feeds downloaded: 33.5s
+  Feeds downloaded: 33.3s
   Quick dedup: 0.1s
   Nuanced dedup: 0.4s (approx)
-  URL verification: 245s
+  URL verification: 227s
 
 Results:
-  Total unique apps: 42842
-  With direct URL: 38848
-  Live: 28891
-  Dead: 786
-  Unverified: 9171
-  Hacked: 26469
+  Total unique apps: 43012
+  With direct URL: 39018
+  Live: 28800
+  Dead: 1046
+  Unverified: 9172
+  Hacked: 26501
   Kamo: 838
 
 Feeds stats: {
@@ -55,21 +55,21 @@ Feeds stats: {
   "game": 93,
   "epic": 3,
   "rifty": 44,
+  "kb01111": 55,
   "wuxu": 37,
   "wuxu2": 37,
-  "kb01111": 55,
   "utm": 2,
-  "sidestore": 23,
-  "spotc": 3,
-  "provenance": 4,
   "geode": 1,
   "cypwn": 210,
+  "sidestore": 23,
   "pokemmo": 1,
+  "spotc": 3,
+  "provenance": 4,
   "burrito": 7,
-  "accretion": 5209,
+  "accretion": 5362,
+  "nabzclan": 683,
   "buildstore": 3987,
-  "nabzclan": 655,
-  "apptesters": 11082,
+  "apptesters": 11086,
   "unkeyapp": 6085,
   "foxster": 0,
   "countdown": 0,
